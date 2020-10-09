@@ -6,7 +6,6 @@ crtndist
   $ crtndist CommonsMath3ModulePath | mongoDBurl
 
 * テーブルの型  
-
   DataBase名:distdb  
   コレクション名:norminv  
 
