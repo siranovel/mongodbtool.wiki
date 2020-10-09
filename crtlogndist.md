@@ -11,7 +11,7 @@ crtlogndist
   コレクション名:lognorminv  
 
   |カラム名|型     |  
-  ==================  
+  |-------|--------|  
   |_id     |ID     |  
   |p       |double |  
   |logz    |double |  
