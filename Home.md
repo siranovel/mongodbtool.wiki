@@ -1,1 +1,26 @@
-Welcome to the mongodbtool wiki!
+mongodbtool
+===========
+commons-math3を利用して、分布表のデータをmongodbに格納ツールです。
+
+* ツールの種類
+  - crtdist
+    - [crtndist](crtndist)
+    - [crtlogndist](crtlogndist)
+    - [crttdist](crttdist)
+    - [crtfdist](crtfdist)
+    - [crtparetodist](crtparetodist)
+    - [crtzipfdist](crtzipfdist)
+  - [dropdist](dropdist)
+  - [dspdbs](dspdbs)
+
+* テーブル一覧  
+  DataBase名:distdb  
+  
+  |テーブル名称    |コレクション名|
+  |----------------|--------------|
+  |逆標準正規分布表|norminv       |
+  |対数正規分布表  |lognorminv    |
+  |T分布表         |tinv          |
+  |F分布表         |finv          |
+  |パレット分布表  |gpinv         |
+  |Zipf分布表      |zipfinv       |
