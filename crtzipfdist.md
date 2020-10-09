@@ -12,7 +12,7 @@ Zipf分布表の作成する
   |カラム名|型     |
   |--------|-------|
   |_id     |ID     |
-  |elm     |double |
+  |elm     |int32 |
   |exponent|double |
   |p       |double |
   |zipf    |double |
