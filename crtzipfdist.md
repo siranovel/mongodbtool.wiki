@@ -12,10 +12,10 @@ Zipf分布表の作成する
   |カラム名|型     |
   |--------|-------|
   |_id     |ID     |
-  |elm     |int32 |
+  |elm     |int32  |
   |exponent|double |
   |p       |double |
-  |zipf    |double |
+  |zipf    |int32  |
   
 * クラス図  
 ![crtzipfdist](https://github.com/siranovel/mongodbtool/blob/master/images/pkgCrtZipfDist.jpg)
