@@ -10,6 +10,7 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
     - [crtfdist](crtfdist)
     - [crtparetodist](crtparetodist)
     - [crtzipfdist](crtzipfdist)
+    - [crtbebidist](crtbebidist)
   - [dropdist](dropdist)
   - [dspdbs](dspdbs)
 
@@ -24,3 +25,4 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
   |F分布表         |finv          |
   |パレット分布表  |gpinv         |
   |Zipf分布表      |zipfinv       |
+  |ベータ2項分布表 |bebi          |
