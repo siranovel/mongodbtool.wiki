@@ -4,6 +4,7 @@ Zipf分布表の作成する
 
 * 使い方  
   $ crtzipfdist CommonsMath3ModulePath numberOfElements exponent | mongoDBurl  
+有意水準:0.05
 
 * テーブルの型  
   DataBase名:distdb  
