@@ -4,7 +4,7 @@ F分布表の作成する
 
 * 使い方  
   $ crtfdist CommonsMath3ModulePath numeratorDegreesOfFreedom degreesOfFreedom | mongoDBurl  
-  パーセント点:0.05、0.025  
+  有意水準:0.05、0.025  
 
 * テーブルの型  
   DataBase名:distdb  
