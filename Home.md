@@ -11,8 +11,10 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
     - [crtparetodist](crtparetodist)
     - [crtzipfdist](crtzipfdist)
     - [crtbebidist](crtbebidist)
+    - [crtchi2dist](crtchi2dist)
   - [dropdist](dropdist)
   - [dspdbs](dspdbs)
+  - [dspdistdbs](dspdistdbs)
 
 * テーブル一覧  
   DataBase名:distdb  
@@ -26,3 +28,4 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
   |パレット分布表  |gpinv         |
   |Zipf分布表      |zipfinv       |
   |ベータ2項分布表 |bebi          |
+  |階２乗分布表    |chi2inv       |
