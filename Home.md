@@ -18,6 +18,12 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
     - [crtgudist](crtgudist)
     - [crthgedist](crthgedist)
     - [crtgndist](crtgndist)
+    - [crtladist](crtladist)
+    - [crtledist](crtledist)
+    - [crtlogdist](crtlogdist)
+    - [crtngdist](crtngdist)
+    - [crttgldist](crttgldist)
+    - [crtwbldist](crtwbldist)
   - [dropdist](dropdist)
   - [dspdbs](dspdbs)
   - [dspdistdbs](dspdistdbs)
@@ -41,3 +47,9 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
   |ガンベル分布表            |guinv         |
   |超幾何分布表              |hgeinv        |
   |スミルノフ・グラブス分布表|gninv         |
+  |ラプラス分布表            |lainv         |
+  |レヴェ分布表              |leinv         |
+  |ロジスティック分布         |loginv        |
+  |仲上分布表                |nginv         |
+  |トライアングル分布表      |tglinv        |
+  |ワイブル分布表            |wblinv        |
