@@ -24,6 +24,7 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
     - [crtngdist](crtngdist)
     - [crttgldist](crttgldist)
     - [crtwbldist](crtwbldist)
+    - [crtcauchydist](crtcauchydist)
   - [dropdist](dropdist)
   - [dspdbs](dspdbs)
   - [dspdistdbs](dspdistdbs)
@@ -33,8 +34,8 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
   
   |テーブル名称              |コレクション名|
   |--------------------------|--------------|
-  |逆標準正規分布表           |norminv       |
-  |対数正規分布表             |lognorminv    |
+  |逆標準正規分布表          |norminv       |
+  |対数正規分布表            |lognorminv    |
   |T分布表                   |tinv          |
   |F分布表                   |finv          |
   |パレット分布表            |gpinv         |
@@ -49,7 +50,7 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
   |スミルノフ・グラブス分布表|gninv         |
   |ラプラス分布表            |lainv         |
   |レヴェ分布表              |leinv         |
-  |ロジスティック分布         |loginv        |
   |仲上分布表                |nginv         |
   |トライアングル分布表      |tglinv        |
   |ワイブル分布表            |wblinv        |
+  |コーシー分布表            |cauchyinv     |
