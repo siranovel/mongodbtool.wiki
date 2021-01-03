@@ -28,6 +28,7 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
   - [dropdist](dropdist)
   - [dspdbs](dspdbs)
   - [dspdistdbs](dspdistdbs)
+  - [dspdistdts](dspdistdts)
 
 * テーブル一覧  
   DataBase名:distdb  
