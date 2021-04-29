@@ -22,6 +22,7 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
     - [crtledist](crtledist)
     - [crtlogdist](crtlogdist)
     - [crtngdist](crtngdist)
+    - [crtpodist](crtpodist)
     - [crttgldist](crttgldist)
     - [crtwbldist](crtwbldist)
     - [crtcauchydist](crtcauchydist)
@@ -52,6 +53,7 @@ commons-math3を利用して、分布表のデータをmongodbに格納ツール
   |ラプラス分布表            |lainv         |
   |レヴェ分布表              |leinv         |
   |仲上分布表                |nginv         |
+  |ポイソン分布表            |poinv         |
   |トライアングル分布表      |tglinv        |
   |ワイブル分布表            |wblinv        |
   |コーシー分布表            |cauchyinv     |
